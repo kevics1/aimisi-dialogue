@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# CodeGraph
+.codegraph/
+
+# Embedding models (downloaded locally, ~90MB)
+models/
+
+# Project data (generated, not source)
+data/chroma_db/
+
+# Binary audio files
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
